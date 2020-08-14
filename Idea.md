@@ -1,4 +1,4 @@
-Thoughts about this project
+**Thoughts about this project**
 
 Modify data with the classy Rails way with auth and fetch it over the public graphQL-API
 
@@ -7,3 +7,8 @@ A User creates a workspace that can be shared with other Users. Within this work
 At the second version there can be topic only for pictures and ... ??? richtext and other text based formats??
 
 Also there should be a published button or a input at which point the entry of a topic will be published.
+
+Features:
+Login
+Workspaces -> Topics -> Entries
+Topics are Text, Markdown, Pictures, JSON
