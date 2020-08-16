@@ -10,5 +10,12 @@ Also there should be a published button or a input at which point the entry of a
 
 Features:
 Login
-Workspaces -> Topics -> Entries
+Topics -> Entries
 Topics are Text, Markdown, Pictures, JSON
+
+
+
+Version X Ideas:
+- Versioning of the entries
+- Set a Publish for Entries
+- Create multiple Workspaces to store topics in
